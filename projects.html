@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Rohan J</title>
+<meta name="description" content="Projects by Rohan J: ShiftKey, an F1 racing game with an AI waypoint engine, and a CUDA image processing engine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">Rohan J</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<h1>Projects</h1><p class="lede">A desktop tool, a game, and a GPU framework.</p><section><article class="proj" id="cuda-engine">
+<div><h2>CUDA Image Processing Engine</h2><ul class="tags"><li>CUDA</li><li>C++</li><li>PyTorch</li><li>GPU computing</li></ul></div>
+<ul><li>Built a GPU-accelerated image processing framework by developing custom CUDA kernels and integrating them as PyTorch C++ extensions. It runs Gaussian blur, RGB-to-grayscale conversion, edge sharpening and bilinear interpolation in real time.</li><li>Applied CUDA optimization techniques including multidimensional grid and block mapping, channel-level parallelism and efficient GPU memory access. The result was sub-millisecond kernel execution and significant speedups over CPU-based implementations.</li></ul>
+</article>
+<article class="proj" id="shiftkey">
+<div><h2>ShiftKey</h2><ul class="tags"><li>Qt</li><li>C++</li><li>Multithreading</li><li>File system</li><li>Clipboard API</li></ul></div>
+<ul><li>Built a cross-platform productivity launcher, similar to macOS Spotlight, using Qt and C++. It has fast file search, web search, clipboard history and system state management.</li><li>Engineered a multithreaded background file indexing system that keeps the file database updated without blocking the UI, giving much faster search than Windows Explorer.</li></ul>
+</article>
+<article class="proj" id="f1-game">
+<div><h2>F1 Racing Game with AI Waypoint Engine</h2><ul class="tags"><li>Python</li><li>Pygame</li><li>AI pathfinding</li></ul></div>
+<ul><li>Developed an F1 racing game in Python with Pygame and a custom waypoint engine. AI opponents follow user-designed racing lines loaded dynamically from waypoint files.</li><li>Implemented realistic AI driving with turning physics, acceleration, pixel-perfect collision detection and smooth camera tracking. The track-design workflow is kept separate from game logic, so tracks are easy to customize.</li></ul>
+</article>
+</section><p><a href="https://github.com/Gowdarohan">See more on GitHub</a></p>
+</div></main>
+<footer class="site"><div class="wrap">
+<span>Rohan J, Bengaluru, India</span>
+<span><a href="https://github.com/Gowdarohan">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/rohan-j-7b606a332/">LinkedIn</a></span>
+</div></footer>
+
+</body>
+</html>
